@@ -2,6 +2,8 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 pytest-cache-files-*/
-outputs/
+outputs/*
+!outputs/pd_collocated_b500_inflight1/
+!outputs/pd_collocated_b500_inflight1/**
 outputs2/
 perm_test_root.txt
